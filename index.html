@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minimal Journal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="journal">
+    <h1>📝 Minimal Journal</h1>
+    <textarea id="entry" placeholder="Write your thought of the day..."></textarea>
+    <br>
+    <button onclick="saveEntry()">Save Thought</button>
+    <div class="output" id="savedEntry"></div>
+  </div>
+
+  <script>
+    function saveEntry() {
+      let text = document.getElementById("entry").value;
+      if(text.trim() === ""){
+        document.getElementById("savedEntry").innerText = "✨ Nothing written yet...";
+      } else {
+        document.getElementById("savedEntry").innerText = "🌟 Today’s thought: " + text;
+      }
+    }
+  </script>
+</body>
+</html>
